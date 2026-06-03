@@ -230,8 +230,9 @@ h3 {
   display: grid;
   grid-template-columns: 0.88fr 1.12fr;
   gap: 24px;
-  min-height: 94vh;
-  padding: 64px;
+  min-height: min(92vh, 980px);
+  align-items: center;
+  padding: 52px;
   background:
     linear-gradient(135deg, rgba(247, 243, 220, 0.96), rgba(232, 242, 192, 0.96)),
     linear-gradient(120deg, rgba(224, 180, 76, 0.12), transparent 58%);
@@ -254,6 +255,7 @@ h3 {
   align-content: center;
   gap: 18px;
   color: var(--text-dark);
+  padding-block: 16px;
 }
 
 .hero-copy h1,
@@ -316,8 +318,8 @@ h3 {
 
 .hero-stage {
   position: relative;
-  width: min(720px, 100%);
-  min-height: 680px;
+  width: min(620px, 100%);
+  aspect-ratio: 4 / 5;
   border-radius: 34px;
   background:
     radial-gradient(circle at 70% 18%, rgba(255, 255, 255, 0.64), transparent 24%),
@@ -327,10 +329,13 @@ h3 {
 }
 
 .hero-pour-image {
-  position: relative;
+  position: absolute;
+  inset: 0;
   z-index: 3;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .hero-watermark {
@@ -347,7 +352,7 @@ h3 {
 .hero-word {
   position: absolute;
   z-index: 2;
-  font-size: clamp(3rem, 8vw, 5.4rem);
+  font-size: clamp(2.8rem, 5vw, 4.6rem);
   font-weight: 900;
   line-height: 0.92;
   letter-spacing: -0.06em;
@@ -355,16 +360,16 @@ h3 {
 }
 
 .hero-word--top {
-  top: 44px;
-  right: 34px;
-  max-width: 4ch;
+  top: 36px;
+  right: 26px;
+  max-width: 3.6ch;
   text-align: right;
 }
 
 .hero-word--bottom {
-  left: 34px;
-  bottom: 34px;
-  max-width: 3.8ch;
+  left: 24px;
+  bottom: 28px;
+  max-width: 3.3ch;
 }
 
 .hero-stream {
@@ -685,24 +690,49 @@ h3 {
 
 .film-section {
   display: grid;
-  gap: 22px;
+  grid-template-columns: 0.44fr 0.56fr;
+  gap: 28px;
+  align-items: center;
   background:
     radial-gradient(circle at top right, rgba(224, 180, 76, 0.12), transparent 18%),
     linear-gradient(180deg, rgba(12, 24, 17, 0.96), rgba(16, 31, 22, 0.92));
 }
 
+.film-copy {
+  display: grid;
+  gap: 14px;
+}
+
+.film-copy p,
+.film-copy h2 {
+  color: rgba(248, 242, 231, 0.96);
+}
+
+.film-copy p {
+  max-width: 38ch;
+  opacity: 0.92;
+}
+
+.film-copy .eyebrow {
+  color: rgba(217, 204, 167, 0.88);
+}
+
 .film-frame {
   position: relative;
   overflow: hidden;
+  justify-self: end;
+  width: min(480px, 100%);
   border-radius: 32px;
   border: 1px solid rgba(255, 241, 212, 0.12);
   background: rgba(0, 0, 0, 0.18);
+  aspect-ratio: 9 / 16;
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.22);
 }
 
 .film-video {
   width: 100%;
   display: block;
-  aspect-ratio: 16 / 9;
+  height: 100%;
   object-fit: cover;
 }
 
@@ -929,8 +959,17 @@ h3 {
     border-radius: 28px;
   }
 
+  .film-section {
+    grid-template-columns: 1fr;
+  }
+
+  .film-frame {
+    justify-self: stretch;
+  }
+
   .hero-stage {
-    min-height: 540px;
+    width: 100%;
+    max-width: 560px;
   }
 
   .floating-chip {
@@ -960,7 +999,7 @@ h3 {
   }
 
   .hero-word {
-    font-size: 2.6rem;
+    font-size: 2.2rem;
   }
 
   .hero-word--top {
@@ -982,6 +1021,10 @@ h3 {
   }
 
   .hero-stage {
-    min-height: 420px;
+    max-width: 100%;
+  }
+
+  .hero-side-note {
+    justify-self: start;
   }
 }

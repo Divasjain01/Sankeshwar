@@ -15,6 +15,7 @@ export function LaunchFilmSection() {
         <video
           className="film-video"
           src={brandAssets.launchFilm}
+          poster={brandAssets.purity1L}
           autoPlay
           muted
           loop
