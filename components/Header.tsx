@@ -1,22 +1,38 @@
 "use client";
 
-import { navigation } from "@/data/siteContent";
+import { brandAssets, navigation } from "@/data/siteContent";
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { useState } from "react";
 import { MagneticButton } from "./MagneticButton";
 
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const { scrollY } = useScroll();
+
+  useMotionValueEvent(scrollY, "change", (value) => {
+    setScrolled(value > 24);
+  });
 
   return (
-    <header className="site-header">
+    <header className={`site-header ${scrolled ? "site-header--scrolled" : "site-header--top"}`}>
       <Link href="/" className="brand-mark" aria-label="Sankeshwar Foods home">
-        <span className="brand-mark__eyebrow">Since 1970s</span>
-        <span className="brand-mark__title">Sankeshwar</span>
+        <Image
+          src={brandAssets.logoMark}
+          alt="Sankeshwar logo mark"
+          width={46}
+          height={46}
+          className="brand-mark__logo"
+        />
+        <span>
+          <span className="brand-mark__eyebrow">Since 1970s</span>
+          <span className="brand-mark__title">Sankeshwar Foods</span>
+        </span>
       </Link>
 
       <nav className="desktop-nav" aria-label="Main navigation">
@@ -32,7 +48,7 @@ export function Header() {
 
       <div className="header-actions">
         <MagneticButton href="/contact" variant="secondary">
-          Inquire Now
+          Enquire Now
         </MagneticButton>
         <button
           type="button"

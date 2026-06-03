@@ -1,49 +1,52 @@
 import { BenefitsGrid } from "@/components/BenefitsGrid";
 import { ContactForm } from "@/components/ContactForm";
 import { GalleryGrid } from "@/components/GalleryGrid";
+import { HeritageStatement } from "@/components/HeritageStatement";
 import { HeroExperience } from "@/components/HeroExperience";
+import { LaunchFilmSection } from "@/components/LaunchFilmSection";
 import { ProcessStory } from "@/components/ProcessStory";
 import { ProductShowcase } from "@/components/ProductShowcase";
-import { QuoteCarousel } from "@/components/QuoteCarousel";
 import { SectionReveal } from "@/components/SectionReveal";
-import { blogPosts, heritagePoints } from "@/data/siteContent";
+import { blogPosts } from "@/data/siteContent";
 
 export default function HomePage() {
   return (
     <>
       <HeroExperience />
 
-      <SectionReveal className="content-section content-section--light">
-        <div className="section-grid">
+      <SectionReveal className="pour-section">
+        <div className="section-grid section-grid--visual">
           <div>
-            <span className="eyebrow">A Legacy Pressed with Patience</span>
-            <h2>Quiet premium confidence, built over decades.</h2>
+            <span className="eyebrow">Pure Health / Pure Taste</span>
+            <h2>The pour that turns a kitchen staple into a launch moment.</h2>
             <p>
-              Sankeshwar Foods & Beverages carries the feeling of a trusted kitchen tradition:
-              steady, grounded, and made with care rather than noise. The story is about
-              consistency, honest sourcing, and a calm belief that quality never needs to shout.
+              Built around the new 1L creative, the experience leads with freshness, clarity,
+              and a calm confidence that feels more campaign than catalogue.
             </p>
           </div>
-          <div className="heritage-grid">
-            {heritagePoints.map((point) => (
-              <article key={point.label} className="heritage-card">
-                <span>{point.label}</span>
-                <p>{point.value}</p>
-              </article>
-            ))}
+          <div className="pour-points">
+            <article className="heritage-card">
+              <span>1L Bottle</span>
+              <p>Made for clean daily use, premium shelves, and ingredient-led cooking moments.</p>
+            </article>
+            <article className="heritage-card">
+              <span>Visual First</span>
+              <p>Less brochure, more poster-led storytelling with large imagery and purposeful motion.</p>
+            </article>
           </div>
         </div>
       </SectionReveal>
 
       <ProductShowcase />
       <BenefitsGrid />
-      <QuoteCarousel />
+      <HeritageStatement />
+      <LaunchFilmSection />
       <ProcessStory />
 
-      <SectionReveal className="content-section content-section--light">
+      <SectionReveal className="content-section content-section--light content-section--compact">
         <div className="section-heading">
           <span className="eyebrow">Recipes & Knowledge</span>
-          <h2>Editorial content designed for a food brand with depth.</h2>
+          <h2>Editorial content that supports the product story without overpowering it.</h2>
         </div>
         <div className="blog-grid">
           {blogPosts.map((post) => (

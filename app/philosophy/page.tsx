@@ -1,3 +1,4 @@
+import { HeritageStatement } from "@/components/HeritageStatement";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { QuoteCarousel } from "@/components/QuoteCarousel";
@@ -18,6 +19,7 @@ export default function PhilosophyPage() {
         title="Calm words. Honest ingredients. Timeless direction."
         description="Sankeshwar's philosophy is less about marketing volume and more about belief, memory, and the values that make a brand dependable."
       />
+      <HeritageStatement />
       <QuoteCarousel />
       <SectionReveal className="content-section">
         <div className="quote-stack">

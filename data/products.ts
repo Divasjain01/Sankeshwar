@@ -1,41 +1,39 @@
 export const products = [
   {
-    name: "500ml Premium Bottle",
-    format: "Bottle",
+    name: "1L Filtered Groundnut Oil",
+    format: "1L Bottle",
     description:
-      "A refined shelf-ready presentation for modern kitchens that still want the reassurance of tradition.",
-    note: "Ideal for everyday premium cooking and direct retail presentation.",
-    accent: "gold"
+      "Made for everyday kitchens that choose purity, taste, and tradition in a premium easy-to-pour bottle.",
+    note: "The launch format for fresh meals, everyday cooking, and modern shelves.",
+    accent: "cream",
+    imageSrc: "/assets/sankeshwar-purity-1l.jpg",
+    backgroundWord: "PURITY",
+    cta: "Enquire for 1L"
   },
   {
-    name: "Family Refill Pouch",
-    format: "Pouch",
+    name: "5L Filtered Groundnut Oil",
+    format: "5L Tin",
     description:
-      "A flexible refill format with the same filtered heritage character, designed for regular household use.",
-    note: "Practical for replenishment without compromising the brand's warm premium tone.",
-    accent: "terracotta"
-  },
-  {
-    name: "Groundnut Oil Tin",
-    format: "Tin",
-    description:
-      "A larger reserve format made for families and kitchens that value dependable volume and consistent purity.",
-    note: "Built for sustained use with a familiar, trust-led product story.",
-    accent: "olive"
+      "A family-size format for regular cooking, trusted taste, and everyday nourishment.",
+    note: "Built for homes that need generous volume without losing the premium Sankeshwar feel.",
+    accent: "forest",
+    imageSrc: "/assets/sankeshwar-benefits-5l.jpg",
+    backgroundWord: "BENEFITS",
+    cta: "Enquire for 5L"
   }
 ];
 
 export const productComparison = [
   {
-    heading: "Format Flexibility",
-    text: "Bottle, pouch, and tin formats keep the experience premium while supporting different household rhythms."
+    heading: "1L Everyday Use",
+    text: "A clean bottle format for daily cooking, conscious households, and premium shelf presence."
   },
   {
-    heading: "Usage Confidence",
-    text: "Suitable for daily Indian cooking, from simple meals to richer family preparations."
+    heading: "5L Family Reserve",
+    text: "A larger kitchen staple for homes that cook often and choose trusted filtered oil every day."
   },
   {
-    heading: "Shelf Presence",
-    text: "The deep green identity and golden warmth create a strong, polished retail impression."
+    heading: "Unified Brand Feel",
+    text: "Both formats share the deep green Sankeshwar identity, golden warmth, and calm premium confidence."
   }
 ];

@@ -4,12 +4,12 @@ import { SectionReveal } from "./SectionReveal";
 
 export function GalleryGrid() {
   return (
-    <SectionReveal className="content-section">
+    <SectionReveal className="content-section gallery-section">
       <div className="section-heading">
-        <span className="eyebrow">Instagram-Inspired Gallery</span>
-        <h2>A premium campaign feed built from product mood, texture, and restraint.</h2>
+        <span className="eyebrow">Brand Posters</span>
+        <h2>A campaign wall built from launch visuals, product confidence, and premium restraint.</h2>
       </div>
-      <div className="gallery-grid">
+      <div className="gallery-grid gallery-grid--masonry">
         {galleryItems.map((item) =>
           item.type === "image" ? (
             <figure key={item.src} className="gallery-card gallery-card--image">

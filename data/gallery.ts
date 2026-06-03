@@ -1,24 +1,31 @@
 export const galleryItems = [
   {
     type: "image" as const,
-    src: "/assets/sankeshwar-shelf.jpg",
-    alt: "Sankeshwar filtered groundnut oil bottles on shelf",
-    caption: "Retail shelf confidence and deep premium green identity."
+    src: "/assets/sankeshwar-pour-1l.jpg",
+    alt: "Sankeshwar 1L bottle pouring oil",
+    caption: "Pure Health. Pure Taste."
   },
   {
     type: "image" as const,
-    src: "/assets/sankeshwar-poster.png",
-    alt: "Sankeshwar promotional poster creative",
-    caption: "Poster-led campaign styling with warmth, stagecraft, and product focus."
+    src: "/assets/sankeshwar-benefits-5l.jpg",
+    alt: "Sankeshwar 5L benefits creative",
+    caption: "One Oil, Many Benefits."
   },
   {
-    type: "text" as const,
-    title: "Ingredient Mood",
-    description: "Groundnuts, golden glow, and editorial restraint become the visual rhythm of the brand."
+    type: "image" as const,
+    src: "/assets/sankeshwar-purity-1l.jpg",
+    alt: "Sankeshwar 1L purity creative",
+    caption: "Nature's Richness & Purity."
+  },
+  {
+    type: "image" as const,
+    src: "/assets/sankeshwar-logo-mark.jpg",
+    alt: "Sankeshwar logo mark",
+    caption: "Light, Local & Fresh."
   },
   {
     type: "text" as const,
     title: "Campaign Texture",
-    description: "Split tones, layered light, and premium framing create a feed that feels curated rather than generic."
+    description: "Poster-scale typography, deep green atmosphere, and bold product imagery make the brand feel like a launch moment."
   }
 ];

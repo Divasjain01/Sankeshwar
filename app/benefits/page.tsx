@@ -15,13 +15,13 @@ export default function BenefitsPage() {
       <PageHero
         eyebrow="Health & Benefits"
         title="One oil, many reasons to feel good about everyday cooking."
-        description="The tone stays responsible and practical, focusing on natural purity, familiarity, and kitchen confidence."
+        description="A visual-first benefits page shaped by the 5L creative, grounded in premium brand language and responsible everyday claims."
       />
       <BenefitsGrid />
       <SectionReveal className="content-section content-section--light">
         <div className="section-grid">
           <div>
-            <h2>Responsible, warm, and useful benefit storytelling.</h2>
+            <h2>Visual benefit storytelling with a cleaner premium rhythm.</h2>
             <p>
               Sankeshwar speaks about filtered groundnut oil in a grounded way: natural goodness,
               traditional familiarity, and a sense of daily trust rather than overclaiming.

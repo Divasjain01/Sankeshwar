@@ -1,24 +1,29 @@
+import Image from "next/image";
 import { products } from "@/data/products";
 import { SectionReveal } from "./SectionReveal";
 import { MagneticButton } from "./MagneticButton";
 
 export function ProductShowcase() {
   return (
-    <SectionReveal className="content-section">
-      <div className="section-heading">
-        <span className="eyebrow">Product Formats</span>
-        <h2>Campaign-style product storytelling, not commodity presentation.</h2>
+    <SectionReveal className="product-reveal">
+      <div className="section-heading section-heading--center">
+        <span className="eyebrow">Product Reveal</span>
+        <h2>Two formats. One confident, heritage-rich product world.</h2>
       </div>
-      <div className="product-grid">
+      <div className="product-editorial-grid">
         {products.map((product) => (
-          <article key={product.name} className={`product-card product-card--${product.accent}`}>
-            <span className="product-pill">{product.format}</span>
-            <h3>{product.name}</h3>
-            <p>{product.description}</p>
-            <small>{product.note}</small>
-            <MagneticButton href="/products" variant="secondary">
-              View Details
-            </MagneticButton>
+          <article key={product.name} className={`product-editorial product-editorial--${product.accent}`}>
+            <div className="product-editorial__word">{product.backgroundWord}</div>
+            <div className="product-editorial__copy">
+              <span className="product-pill">{product.format}</span>
+              <h3>{product.name}</h3>
+              <p>{product.description}</p>
+              <small>{product.note}</small>
+              <MagneticButton href="/contact">{product.cta}</MagneticButton>
+            </div>
+            <div className="product-editorial__media">
+              <Image src={product.imageSrc} alt={product.name} width={1080} height={1080} />
+            </div>
           </article>
         ))}
       </div>

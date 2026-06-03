@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HeritageStatement } from "@/components/HeritageStatement";
 import { PageHero } from "@/components/PageHero";
 import { SectionReveal } from "@/components/SectionReveal";
 
@@ -43,6 +44,7 @@ export default function AboutPage() {
           </div>
         </div>
       </SectionReveal>
+      <HeritageStatement />
       <SectionReveal className="content-section">
         <div className="section-heading">
           <span className="eyebrow">Timeline</span>

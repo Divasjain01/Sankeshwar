@@ -13,8 +13,8 @@ export default function GalleryPage() {
     <>
       <PageHero
         eyebrow="Gallery"
-        title="Campaign visuals, shelf presence, and ingredient mood."
-        description="A stylized visual feed designed to feel curated rather than embedded."
+        title="Campaign posters, product moments, and brand texture."
+        description="A gallery page built around the newer Sankeshwar creatives, with a more editorial poster-wall feel."
       />
       <GalleryGrid />
     </>

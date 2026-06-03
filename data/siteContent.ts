@@ -15,6 +15,14 @@ export const siteMeta = {
   ]
 };
 
+export const brandAssets = {
+  logoMark: "/assets/sankeshwar-logo-mark.jpg",
+  pour1L: "/assets/sankeshwar-pour-1l.jpg",
+  benefits5L: "/assets/sankeshwar-benefits-5l.jpg",
+  purity1L: "/assets/sankeshwar-purity-1l.jpg",
+  launchFilm: "/assets/sankeshwar-launch-film.mp4"
+};
+
 export const navigation = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
@@ -28,30 +36,29 @@ export const navigation = [
 
 export const heroContent = {
   eyebrow: "Filtered Groundnut Oil",
-  title: "50+ Years of Timeless Wisdom in Every Drop",
+  title: "Pure Health. Pure Taste.",
   description:
-    "Filtered groundnut oil rooted in tradition, crafted with honest ingredients, and made for conscious everyday cooking.",
+    "A premium groundnut oil experience shaped by heritage, poured with confidence, and made for kitchens that choose honesty over noise.",
   tags: [
-    "Tradition over trends",
-    "Quiet confidence, honest ingredients",
-    "In a world of choices, we return to what feels right"
+    "1L everyday bottle",
+    "5L family tin",
+    "50+ years of quiet wisdom"
   ]
 };
 
 export const heritagePoints = [
-  { label: "50+ Years", value: "Trusted by generations of households" },
-  { label: "Filtered Process", value: "Rooted in patient, traditional wisdom" },
-  { label: "Honest Ingredients", value: "A brand language built around purity and restraint" },
-  { label: "Modern Confidence", value: "A heritage product reframed with premium clarity" }
+  { label: "Tradition over trends", value: "A heritage-forward kitchen philosophy carried across generations." },
+  { label: "Quiet confidence", value: "Premium without noise, modern without abandoning roots." },
+  { label: "Honest ingredients", value: "Filtered groundnut oil made to feel familiar, pure, and dependable." }
 ];
 
 export const benefits = [
   "Naturally Cholesterol Free",
   "Promotes Gut Health",
   "Maintains Healthy Skin",
-  "Ideal for Everyday Cooking",
-  "Traditional Goodness",
-  "Honest Ingredients"
+  "Ideal for All Types of Cooking",
+  "A1 Grade Groundnuts",
+  "Premium Quality"
 ];
 
 export const processSteps = [
@@ -73,7 +80,7 @@ export const processSteps = [
   {
     id: "04",
     title: "Quality Packing",
-    description: "Thoughtfully packed into bottle, pouch, and tin formats for modern households."
+    description: "Thoughtfully packed into 1L and 5L formats for modern households."
   },
   {
     id: "05",
@@ -106,4 +113,15 @@ export const contactDetails = {
   instagram: "@sankeshwarfoods",
   whatsappLabel: "Chat on WhatsApp",
   address: "Sankeshwar Foods & Beverages, Belagavi, Karnataka, India"
+};
+
+export const heritageStatement = {
+  title: "Tradition over trends.",
+  body:
+    "For over five decades, Sankeshwar has carried forward the quiet wisdom of Indian kitchens - filtered groundnut oil made with patience, care, and honest ingredients.",
+  quotes: [
+    "Quiet confidence, honest ingredients.",
+    "In a world of choices, we return to what feels right.",
+    "Every journey begins with intention."
+  ]
 };

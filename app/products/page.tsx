@@ -5,9 +5,9 @@ import { SectionReveal } from "@/components/SectionReveal";
 import { productComparison } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "Sankeshwar Products | Bottle, Pouch, and Tin Groundnut Oil Formats",
+  title: "Sankeshwar Products | 1L Bottle and 5L Tin Groundnut Oil",
   description:
-    "Explore Sankeshwar groundnut oil in bottle, pouch, and tin formats with premium presentation and practical everyday cooking notes."
+    "Explore Sankeshwar groundnut oil in its two available premium formats: the 1L bottle and 5L tin."
 };
 
 export default function ProductsPage() {
@@ -15,14 +15,14 @@ export default function ProductsPage() {
     <>
       <PageHero
         eyebrow="Product Formats"
-        title="Built for modern kitchens, anchored in traditional quality."
-        description="Each format is presented like a campaign piece: clean, dimensional, and intentionally premium."
+        title="Two product formats, presented like a premium launch system."
+        description="Only the 1L filtered groundnut oil bottle and 5L filtered groundnut oil tin are featured - both designed with a sharper, more visual brand language."
       />
       <ProductShowcase />
       <SectionReveal className="content-section content-section--light">
         <div className="section-heading">
           <span className="eyebrow">Usage Notes</span>
-          <h2>Premium structure with practical household clarity.</h2>
+          <h2>Clear format roles with no unnecessary clutter.</h2>
         </div>
         <div className="quote-stack">
           {productComparison.map((item) => (
