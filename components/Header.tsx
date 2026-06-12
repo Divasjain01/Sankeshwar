@@ -75,6 +75,18 @@ export function Header() {
             className="mobile-nav"
             aria-label="Mobile navigation"
           >
+            <MagneticButton
+              href={orderNowHref}
+              variant="secondary"
+              target="_blank"
+              className="order-now-button order-now-button--mobile"
+            >
+              <span className="order-now-button__content">
+                <span className="order-now-button__drop order-now-button__drop--left" aria-hidden="true" />
+                <span>Order Now</span>
+                <span className="order-now-button__drop order-now-button__drop--right" aria-hidden="true" />
+              </span>
+            </MagneticButton>
             {navigation.map((item) => {
               const active = pathname === item.href;
               return (

@@ -6,7 +6,6 @@ import Image from "next/image";
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { MagneticButton } from "./MagneticButton";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -92,17 +91,6 @@ export function HeroExperience() {
         <span className="eyebrow">Pure Health / Pure Taste</span>
         <h2>{heroContent.title}</h2>
         <p>{heroContent.description}</p>
-        <div className="hero-actions">
-          <MagneticButton href="/products">Explore Products</MagneticButton>
-          <MagneticButton href="/contact" variant="secondary">
-            Enquire Now
-          </MagneticButton>
-        </div>
-        <div className="hero-tags">
-          {heroContent.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
-        </div>
       </div>
 
       <div className="hero-visual">
