@@ -89,8 +89,8 @@ export function HeroExperience() {
     <section ref={containerRef} className="hero-panel" onMouseMove={handleMove}>
       <motion.div className="hero-panel__ambient" style={{ backgroundImage: glow }} />
       <div className="hero-copy">
-        <span className="eyebrow">{heroContent.eyebrow}</span>
-        <h1>{heroContent.title}</h1>
+        <span className="eyebrow">Pure Health / Pure Taste</span>
+        <h2>{heroContent.title}</h2>
         <p>{heroContent.description}</p>
         <div className="hero-actions">
           <MagneticButton href="/products">Explore Products</MagneticButton>
@@ -151,14 +151,6 @@ export function HeroExperience() {
           </motion.div>
           <div className="hero-accent hero-accent--salad" />
           <div className="hero-accent hero-accent--gold" />
-        </motion.div>
-        <motion.div
-          className="hero-side-note"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.4, duration: 0.8 }}
-        >
-          A touch of health in your meal.
         </motion.div>
       </div>
     </section>

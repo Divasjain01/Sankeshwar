@@ -16,6 +16,7 @@ export function BenefitsGrid() {
           width={1080}
           height={1350}
           className="benefits-orbit__image"
+          sizes="(max-width: 860px) 100vw, 36vw"
         />
         {benefits.map((benefit, index) => (
           <div key={benefit} className={`benefit-orbit-chip benefit-orbit-chip--${index + 1}`}>

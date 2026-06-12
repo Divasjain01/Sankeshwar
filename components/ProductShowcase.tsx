@@ -22,7 +22,13 @@ export function ProductShowcase() {
               <MagneticButton href="/contact">{product.cta}</MagneticButton>
             </div>
             <div className="product-editorial__media">
-              <Image src={product.imageSrc} alt={product.name} width={1080} height={1080} />
+              <Image
+                src={product.imageSrc}
+                alt={product.name}
+                width={1080}
+                height={1080}
+                sizes="(max-width: 1180px) 100vw, 48vw"
+              />
             </div>
           </article>
         ))}

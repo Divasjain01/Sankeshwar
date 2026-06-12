@@ -27,10 +27,6 @@ export const navigation = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/products", label: "Products" },
-  { href: "/benefits", label: "Benefits" },
-  { href: "/philosophy", label: "Philosophy" },
-  { href: "/blog", label: "Recipes" },
-  { href: "/gallery", label: "Gallery" },
   { href: "/contact", label: "Contact" }
 ];
 
@@ -86,24 +82,6 @@ export const processSteps = [
     id: "05",
     title: "Everyday Cooking",
     description: "Made for homes that value conscious cooking and timeless kitchen confidence."
-  }
-];
-
-export const blogPosts = [
-  {
-    title: "Why Groundnut Oil Still Belongs in the Indian Kitchen",
-    excerpt: "A calm editorial take on flavor memory, trust, and the staying power of traditional oils.",
-    category: "Kitchen Wisdom"
-  },
-  {
-    title: "Traditional Wisdom in Everyday Cooking",
-    excerpt: "Thoughtful routines and simple ingredient choices that keep meals grounded and satisfying.",
-    category: "Tradition"
-  },
-  {
-    title: "Cooking Tips for Better Everyday Meals",
-    excerpt: "Useful, premium-feeling guidance for households that care about honest food and steady rituals.",
-    category: "Everyday Cooking"
   }
 ];
 
