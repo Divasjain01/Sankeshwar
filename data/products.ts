@@ -8,7 +8,10 @@ export const products = [
     accent: "cream",
     imageSrc: "/assets/sankeshwar-purity-1l.jpg",
     backgroundWord: "PURITY",
-    cta: "Enquire for 1L"
+    enquiryCta: "Enquire for 1L",
+    enquiryHref: "https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20the%201L%20Filtered%20Groundnut%20Oil.",
+    buyCta: "Buy Now",
+    buyHref: "https://amzn.in/d/0cd0KnP3"
   },
   {
     name: "5L Filtered Groundnut Oil",
@@ -19,7 +22,10 @@ export const products = [
     accent: "forest",
     imageSrc: "/assets/sankeshwar-benefits-5l.jpg",
     backgroundWord: "BENEFITS",
-    cta: "Enquire for 5L"
+    enquiryCta: "Enquire for 5L",
+    enquiryHref: "https://wa.me/919999999999?text=Hi%2C%20I%27m%20interested%20in%20the%205L%20Filtered%20Groundnut%20Oil.",
+    buyCta: "Buy Now",
+    buyHref: "https://amzn.in/d/0cTZToPJ"
   }
 ];
 

@@ -19,7 +19,14 @@ export function ProductShowcase() {
               <h3>{product.name}</h3>
               <p>{product.description}</p>
               <small>{product.note}</small>
-              <MagneticButton href="/contact">{product.cta}</MagneticButton>
+              <div className="product-editorial__actions">
+                <MagneticButton href={product.buyHref} target="_blank">
+                  {product.buyCta}
+                </MagneticButton>
+                <MagneticButton href={product.enquiryHref} target="_blank" variant="secondary">
+                  {product.enquiryCta}
+                </MagneticButton>
+              </div>
             </div>
             <div className="product-editorial__media">
               <Image

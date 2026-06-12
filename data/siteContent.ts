@@ -30,6 +30,9 @@ export const navigation = [
   { href: "/contact", label: "Contact" }
 ];
 
+export const orderNowHref =
+  "https://www.amazon.in/s?k=Sankeshwar+Filtered+Groundnut+Peanut+Oil&i=grocery&ref=nb_sb_noss";
+
 export const heroContent = {
   eyebrow: "Filtered Groundnut Oil",
   title: "Pure Health. Pure Taste.",

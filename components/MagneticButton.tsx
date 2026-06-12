@@ -8,13 +8,15 @@ type MagneticButtonProps = {
   children: ReactNode;
   variant?: "primary" | "secondary";
   target?: HTMLAttributeAnchorTarget;
+  className?: string;
 };
 
 export function MagneticButton({
   href,
   children,
   variant = "primary",
-  target
+  target,
+  className
 }: MagneticButtonProps) {
   const ref = useRef<HTMLAnchorElement>(null);
 
@@ -34,7 +36,7 @@ export function MagneticButton({
     }
   };
 
-  const className = `magnetic-button magnetic-button--${variant}`;
+  const buttonClassName = `magnetic-button magnetic-button--${variant}${className ? ` ${className}` : ""}`;
   const external = href.startsWith("http");
 
   if (external) {
@@ -46,7 +48,7 @@ export function MagneticButton({
         rel={target === "_blank" ? "noreferrer" : undefined}
         onMouseMove={handleMove}
         onMouseLeave={reset}
-        className={className}
+        className={buttonClassName}
       >
         {children}
       </a>
@@ -60,7 +62,7 @@ export function MagneticButton({
       target={target}
       onMouseMove={handleMove}
       onMouseLeave={reset}
-      className={className}
+      className={buttonClassName}
     >
       {children}
     </Link>

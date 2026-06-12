@@ -1,6 +1,6 @@
 "use client";
 
-import { brandAssets, navigation } from "@/data/siteContent";
+import { brandAssets, navigation, orderNowHref } from "@/data/siteContent";
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -47,8 +47,12 @@ export function Header() {
       </nav>
 
       <div className="header-actions">
-        <MagneticButton href="/contact" variant="secondary">
-          Enquire Now
+        <MagneticButton href={orderNowHref} variant="secondary" target="_blank" className="order-now-button">
+          <span className="order-now-button__content">
+            <span className="order-now-button__drop order-now-button__drop--left" aria-hidden="true" />
+            <span>Order Now</span>
+            <span className="order-now-button__drop order-now-button__drop--right" aria-hidden="true" />
+          </span>
         </MagneticButton>
         <button
           type="button"
